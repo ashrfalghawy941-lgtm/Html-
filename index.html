@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Academy | تعلم بايثون من الصفر</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#07111f;color:#eef7ff;line-height:1.8}
+header{position:sticky;top:0;z-index:5;background:#081827ee;backdrop-filter:blur(10px);padding:14px 6%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 5px 25px #0008}
+.logo{font-size:22px;font-weight:bold;color:#00e5ff}nav a{color:#fff;text-decoration:none;margin:4px 8px}
+.hero{min-height:520px;display:grid;place-items:center;text-align:center;padding:50px 7%;background:linear-gradient(#06101dcc,#06101dcc),url('https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=1600&q=80') center/cover}
+.hero h1{font-size:clamp(38px,7vw,68px);margin:0;color:#00e5ff}.hero p{max-width:760px;margin:15px auto;color:#d7e2ec;font-size:19px}
+.btn{border:0;border-radius:28px;padding:12px 22px;background:#00e5ff;color:#06101c;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;margin:6px}
+section{padding:65px 7%}.title{text-align:center;margin-bottom:35px}.title h2{color:#00e5ff;font-size:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}.card,.lesson,.quiz,.video{background:#0d1d30;border:1px solid #ffffff12;border-radius:20px;padding:24px;box-shadow:0 12px 30px #0003}.card:hover{transform:translateY(-4px);border-color:#00e5ff}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:14px}.card h3{color:#00e5ff}.lesson{margin:20px auto;max-width:900px}.lesson h3{color:#00e5ff}
+pre{direction:ltr;text-align:left;background:#02070d;color:#73ff9b;padding:18px;border-radius:12px;overflow:auto}
+.quiz{max-width:900px;margin:20px auto}.quiz label{display:block;background:#14283d;padding:10px;border-radius:10px;margin:8px 0;cursor:pointer}.result{font-weight:bold;margin-top:10px}
+.progress{height:14px;background:#162b40;border-radius:20px;overflow:hidden}.bar{height:100%;width:0;background:#00e5ff;transition:.4s}
+.video iframe{width:100%;height:420px;border:0;border-radius:14px}
+#certificate{display:none;max-width:850px;margin:30px auto;padding:50px;text-align:center;border:7px double #00e5ff;background:#0d1d30;border-radius:20px}
+#certificate h2{color:#ffd84d;font-size:38px}input{padding:13px;border-radius:10px;border:0;margin:5px;font-size:16px}
+footer{text-align:center;padding:30px;background:#020914;color:#9fb0c0}
+@media(max-width:700px){header{flex-direction:column;gap:8px}.video iframe{height:240px}section{padding:45px 5%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🐍 Python Academy</div>
+<nav><a href="#home">الرئيسية</a><a href="#lessons">الدروس</a><a href="#videos">الفيديوهات</a><a href="#certificate">الشهادة</a></nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>تعلم Python من الصفر 🐍</h1>
+<p>موقع تعليمي مجاني للمبتدئين: شرح مبسط، أمثلة عملية، اختبارات، نقاط، وفيديوهات تعليمية.</p>
+<a class="btn" href="#lessons">ابدأ التعلم</a>
+</div>
+</section>
+
+<section>
+<div class="title"><h2>ماذا ستتعلم؟</h2><p>مسار مختصر يغطي أهم أساسيات Python للمبتدئ.</p></div>
+<div class="grid">
+<div class="card"><h3>01 — الطباعة</h3><p>تعلم print وكيف تعرض البيانات.</p></div>
+<div class="card"><h3>02 — المتغيرات</h3><p>النصوص والأرقام وتخزين البيانات.</p></div>
+<div class="card"><h3>03 — input</h3><p>استقبال البيانات من المستخدم.</p></div>
+<div class="card"><h3>04 — الشروط</h3><p>if و elif و else.</p></div>
+<div class="card"><h3>05 — الحلقات</h3><p>for و while والتكرار.</p></div>
+<div class="card"><h3>06 — القوائم</h3><p>إنشاء واستخدام Lists.</p></div>
+<div class="card"><h3>07 — الدوال</h3><p>إنشاء Functions وإعادة استخدام الكود.</p></div>
+<div class="card"><h3>08 — المشاريع</h3><p>تطبيق ما تعلمته في مشاريع صغيرة.</p></div>
+</div>
+</section>
+
+<section id="lessons">
+<div class="title"><h2>📚 دروس Python</h2><p>اقرأ الدرس ثم حل الاختبار للحصول على نقاط.</p></div>
+
+<div class="lesson"><h3>الدرس 1: print()</h3><p>الدالة print تستخدم لعرض النصوص والقيم على الشاشة.</p>
+<pre>print("Hello Python")
+print(10 + 5)</pre>
+<div class="quiz"><b>اختبار الدرس:</b><p>ماذا تستخدم لعرض نص على الشاشة؟</p>
+<label><input type="radio" name="q1" value="a"> input()</label>
+<label><input type="radio" name="q1" value="b"> print()</label>
+<label><input type="radio" name="q1" value="c"> range()</label>
+<button class="btn" onclick="check('q1','b','r1')">تصحيح +10 نقاط</button><div id="r1" class="result"></div></div></div>
+
+<div class="lesson"><h3>الدرس 2: المتغيرات</h3><p>المتغير اسم نستخدمه لتخزين قيمة.</p>
+<pre>name = "Ashraf"
+age = 15
+print(name)
+print(age)</pre>
+<div class="quiz"><b>اختبار الدرس:</b><p>أي سطر ينشئ متغيرًا اسمه age؟</p>
+<label><input type="radio" name="q2" value="a"> age = 15</label>
+<label><input type="radio" name="q2" value="b"> print(age)</label>
+<label><input type="radio" name="q2" value="c"> input(age)</label>
+<button class="btn" onclick="check('q2','a','r2')">تصحيح +10 نقاط</button><div id="r2" class="result"></div></div></div>
+
+<div class="lesson"><h3>الدرس 3: input()</h3><p>تستخدم input لاستقبال قيمة من المستخدم.</p>
+<pre>name = input("اكتب اسمك: ")
+print("أهلا", name)</pre>
+<div class="quiz"><b>اختبار الدرس:</b><p>ما وظيفة input؟</p>
+<label><input type="radio" name="q3" value="a"> تكرار الكود</label>
+<label><input type="radio" name="q3" value="b"> استقبال إدخال المستخدم</label>
+<label><input type="radio" name="q3" value="c"> إنشاء قائمة</label>
+<button class="btn" onclick="check('q3','b','r3')">تصحيح +10 نقاط</button><div id="r3" class="result"></div></div></div>
+
+<div class="lesson"><h3>الدرس 4: if</h3><p>نستخدم if لتنفيذ كود عند تحقق شرط.</p>
+<pre>age = 15
+
+if age >= 18:
+    print("Adult")
+else:
+    print("Teenager")</pre>
+<div class="quiz"><b>اختبار الدرس:</b><p>ما الكلمة المستخدمة لبدء الشرط؟</p>
+<label><input type="radio" name="q4" value="a"> if</label>
+<label><input type="radio" name="q4" value="b"> for</label>
+<label><input type="radio" name="q4" value="c"> def</label>
+<button class="btn" onclick="check('q4','a','r4')">تصحيح +10 نقاط</button><div id="r4" class="result"></div></div></div>
+
+<div class="lesson"><h3>الدرس 5: for</h3><p>حلقة for مناسبة لتكرار أمر عدة مرات.</p>
+<pre>for i in range(5):
+    print(i)</pre>
+<div class="quiz"><b>اختبار الدرس:</b><p>ما وظيفة for؟</p>
+<label><input type="radio" name="q5" value="a"> التكرار</label>
+<label><input type="radio" name="q5" value="b"> إنشاء صورة</label>
+<label><input type="radio" name="q5" value="c"> إغلاق البرنامج</label>
+<button class="btn" onclick="check('q5','a','r5')">تصحيح +10 نقاط</button><div id="r5" class="result"></div></div></div>
+
+<div class="lesson"><h3>الدرس 6: Lists</h3><p>القائمة تخزن عدة قيم في متغير واحد.</p>
+<pre>numbers = [1, 2, 3, 4]
+print(numbers[0])</pre>
+<div class="quiz"><b>اختبار الدرس:</b><p>أي رمز يستخدم لإنشاء قائمة؟</p>
+<label><input type="radio" name="q6" value="a"> [ ]</label>
+<label><input type="radio" name="q6" value="b"> ( ) فقط</label>
+<label><input type="radio" name="q6" value="c"> { }</label>
+<button class="btn" onclick="check('q6','a','r6')">تصحيح +10 نقاط</button><div id="r6" class="result"></div></div></div>
+
+<div class="lesson"><h3>الدرس 7: الدوال</h3><p>الدالة تجمع أوامر يمكن استدعاؤها عند الحاجة.</p>
+<pre>def hello():
+    print("Hello")
+
+hello()</pre>
+<div class="quiz"><b>اختبار الدرس:</b><p>ما الكلمة التي تبدأ تعريف الدالة؟</p>
+<label><input type="radio" name="q7" value="a"> def</label>
+<label><input type="radio" name="q7" value="b"> function</label>
+<label><input type="radio" name="q7" value="c"> make</label>
+<button class="btn" onclick="check('q7','a','r7')">تصحيح +10 نقاط</button><div id="r7" class="result"></div></div></div>
+
+<div class="lesson"><h3>الدرس 8: مشروع صغير</h3><p>اجمع ما تعلمته لصنع برنامج ترحيب بسيط.</p>
+<pre>name = input("اسمك: ")
+age = int(input("عمرك: "))
+
+print("مرحبا", name)
+
+if age >= 18:
+    print("Adult")
+else:
+    print("Teenager")</pre>
+<div class="quiz"><b>الاختبار النهائي:</b><p>كم نقطة تحصل عليها عند حل كل الاختبارات الثمانية بشكل صحيح؟</p>
+<label><input type="radio" name="q8" value="a"> 40</label>
+<label><input type="radio" name="q8" value="b"> 80</label>
+<label><input type="radio" name="q8" value="c"> 100</label>
+<button class="btn" onclick="check('q8','b','r8')">تصحيح +10 نقاط</button><div id="r8" class="result"></div></div></div>
+</section>
+
+<section id="videos">
+<div class="title"><h2>🎬 فيديوهات تعليمية</h2><p>فيديو عربي مناسب كبداية لتعلم Python.</p></div>
+<div class="video">
+<iframe src="https://www.youtube.com/embed/UAB4WgecauQ" title="Python للمبتدئين بالعربي" allowfullscreen></iframe>
+<p>الفيديو مضمّن من YouTube، والمحتوى التعليمي مقدم من صاحبه.</p>
+</div>
+</section>
+
+<section>
+<div class="title"><h2>🖼️ صور تعليمية</h2></div>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=900&q=80"><h3>Python</h3><p>ابدأ من الأساسيات.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"><h3>التعلم العملي</h3><p>اكتب الكود وجرب بنفسك.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80"><h3>المشاريع</h3><p>حوّل ما تتعلمه إلى مشاريع.</p></div>
+</div>
+</section>
+
+<section>
+<div class="title"><h2>⭐ تقدمك</h2><p>النقاط محفوظة داخل المتصفح على جهازك.</p></div>
+<div class="card">
+<p>النقاط: <strong id="points">0</strong> / 80</p>
+<div class="progress"><div id="bar" class="bar"></div></div>
+<p id="level">المستوى: مبتدئ 🐣</p>
+</div>
+</section>
+
+<section id="certificate">
+<h2>🏆 شهادة إتمام</h2>
+<p>أدخل اسمك لإظهار شهادة إتمام المسار.</p>
+<input id="student" placeholder="اكتب اسمك">
+<button class="btn" onclick="showCertificate()">إظهار الشهادة</button>
+<div id="cert" style="margin-top:30px"></div>
+</section>
+
+<footer>Python Academy — تعلم Python من الصفر 🐍</footer>
+
+<script>
+let points = Number(localStorage.getItem("python_points") || 0);
+let solved = JSON.parse(localStorage.getItem("python_solved") || "{}");
+
+function render(){
+ document.getElementById("points").textContent=points;
+ document.getElementById("bar").style.width=(points/80*100)+"%";
+ let level=points>=70?"متقدم 🚀":points>=40?"متوسط ⚡":"مبتدئ 🐣";
+ document.getElementById("level").textContent="المستوى: "+level;
+}
+function check(q,answer,result){
+ if(solved[q]){document.getElementById(result).textContent="✅ حصلت على نقاط هذا الاختبار من قبل.";return}
+ const selected=document.querySelector('input[name="'+q+'"]:checked');
+ if(!selected){document.getElementById(result).textContent="⚠️ اختر إجابة.";return}
+ if(selected.value===answer){
+   points+=10; solved[q]=true;
+   localStorage.setItem("python_points",points);
+   localStorage.setItem("python_solved",JSON.stringify(solved));
+   document.getElementById(result).textContent="✅ ممتاز! +10 نقاط";
+   render();
+ }else document.getElementById(result).textContent="❌ إجابة غير صحيحة. حاول مرة أخرى.";
+}
+function showCertificate(){
+ const name=document.getElementById("student").value.trim();
+ if(!name){alert("اكتب اسمك أولا");return}
+ if(points<80){alert("أكمل الاختبارات الثمانية للحصول على الشهادة.");return}
+ document.getElementById("cert").innerHTML="<h3>يشهد هذا الموقع بأن</h3><div style='font-size:34px;color:#ffd84d;margin:20px'>"+escapeHtml(name)+"</div><p>قد أتم أساسيات Python للمبتدئين بنجاح 🐍</p><p>النقاط: 80 / 80</p>";
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
+render();
+</script>
+</body>
+</html>
